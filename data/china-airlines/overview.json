@@ -549,6 +549,16 @@
         "as_of": null,
         "verified_date": "2026-10-23",
         "status": "confirmed"
+      },
+      {
+        "source": "華航｜加拿大育空北方航空聯程合作",
+        "source_url": "https://flights.china-airlines.com/zh-tw/se_20250829_cix4n",
+        "published_date": null,
+        "as_of": null,
+        "verified_date": "2026-11-23",
+        "status": "confirmed",
+        "title": "Air North（4N）：溫哥華轉機的加拿大聯程網絡",
+        "body": "華航官方合作頁確認 CI／4N 聯程機票，經溫哥華銜接基隆拿 YLW、白馬市 YXY、維多利亞 YYJ；黃刀鎮 YZF、道森市 YDA、伊努維克 YEV 還須經白馬市轉機。這六個目的地屬合作延伸，不能增加華航自營直飛航點數。頁面未明列合作起始日，網址日期不作為正式啟用日。"
       }
     ],
     "passenger": [
@@ -1167,6 +1177,16 @@
         "status": "confirmed",
         "title": "六大策略：從基礎到品牌",
         "body": "以安全與治理為基礎，連結機隊航網、產品服務、集團合作及品牌感知。評估策略須同時看安全管理、運能配置和旅客體驗，不能僅以購機數判斷。"
+      },
+      {
+        "source": "華航｜加拿大育空北方航空聯程合作",
+        "source_url": "https://flights.china-airlines.com/zh-tw/se_20250829_cix4n",
+        "published_date": null,
+        "as_of": null,
+        "verified_date": "2026-11-23",
+        "status": "confirmed",
+        "title": "加拿大市場：以聯程延伸區域覆蓋",
+        "body": "Air North 合作以華航溫哥華航班銜接加拿大區域航點。策略解讀：利用夥伴航網擴大可售行程，不必每個目的地都由華航自行投入飛機；旅客仍須比較轉機次數與銜接時間。官方頁只確認聯程售票，不能據此推定共用班號、會員哩程互惠或所有航段由華航承運。"
       }
     ],
     "advantages": [
