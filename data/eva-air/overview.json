@@ -218,6 +218,17 @@
         "as_of": "2025-12-31",
         "verified_date": "2026-10-25",
         "status": "confirmed"
+      },
+      {
+        "source": "長榮航空｜2026 永續獎與 IATA 永續採購",
+        "source_url": "https://www.evaair.com/zh-tw/about-eva-air/news/news-releases/2026-11-25-esg-iata.html",
+        "published_date": "2026-11-25",
+        "as_of": "2026-11-25",
+        "verified_date": "2026-11-26",
+        "status": "confirmed",
+        "corroboration_url": "https://www.cna.com.tw/news/ahel/202611250225.aspx",
+        "title": "綠色供應鏈：三年累計績效",
+        "body": "三年計畫累計 28 家供應商提出 42 項減碳提案，公司揭露總減碳量逾 5 萬噸 CO₂e。此為計畫累計成果，不當作單年航空燃油減排量或直接從公司年度排放扣除。"
       }
     ],
     "organization": [
@@ -281,6 +292,17 @@
         "status": "announced",
         "as_of": "2025-04-07",
         "source_id": "evaOrder"
+      },
+      {
+        "source": "鉅亨網｜長榮 11 月 25 日法說報導",
+        "source_url": "https://news.cnyes.com/news/id/6671696",
+        "published_date": "2026-11-25",
+        "as_of": "2026-11-25",
+        "verified_date": "2026-11-26",
+        "status": "confirmed",
+        "corroboration_url": "https://ec.ltn.com.tw/article/breakingnews/5653160",
+        "title": "777 客改貨：進廠與投運分階段",
+        "body": "11 月法說報導確認首架 777-300ER 已進廠改裝，預計 2027 年第二季投入營運；當時全貨機為 9 架，預計屆時增至 10 架。進廠不等於已交付貨機，投運時程仍屬預估。"
       }
     ],
     "technical": [
@@ -448,6 +470,17 @@
         "status": "confirmed",
         "title": "活生動物專案：777F運送斑哥條紋羚",
         "body": "Harris於美國當地10月26日搭乘BR697自達拉斯起飛，台灣時間10月27日抵達。因箱籠尺寸改採777F貨機，事前安排適應箱籠、裝載固定及專業人員隨行照護。這是單次特殊貨運案例，不代表BR697每日航班或全程不停站。"
+      },
+      {
+        "source": "鉅亨網｜長榮 11 月 25 日法說報導",
+        "source_url": "https://news.cnyes.com/news/id/6671696",
+        "published_date": "2026-11-25",
+        "as_of": "2026-11-25",
+        "verified_date": "2026-11-26",
+        "status": "confirmed",
+        "corroboration_url": "https://ec.ltn.com.tw/article/breakingnews/5653160",
+        "title": "貨運策略：高價貨載與腹艙搭配",
+        "body": "法說說明以 AI 相關貨載與醫藥冷鏈需求為重點，爭取高價貨載及包機、包艙合約，並搭配客機腹艙。這是公司展望；需求強勁不保證未來運價或獲利。"
       }
     ],
     "maintenance": [
@@ -741,6 +774,17 @@
         "status": "confirmed",
         "title": "2026長榮航空馬拉松：運動與城市觀光",
         "body": "官方記錄10月25日在台北舉行馬拉松，現場聚集超過兩萬名海內外跑者。案例連結運動參與、城市觀光及品牌互動；人數採官方活動敘述，不當作經查核的完賽人數或公益受益人數。原頁顯示10月25日，日期不以網址中的10月26日代替。"
+      },
+      {
+        "source": "長榮航空｜2026 永續獎與 IATA 永續採購",
+        "source_url": "https://www.evaair.com/zh-tw/about-eva-air/news/news-releases/2026-11-25-esg-iata.html",
+        "published_date": "2026-11-25",
+        "as_of": "2026-11-25",
+        "verified_date": "2026-11-26",
+        "status": "confirmed",
+        "corroboration_url": "https://www.cna.com.tw/news/ahel/202611250225.aspx",
+        "title": "IATA 永續採購計畫",
+        "body": "2026 年 11 月公告簽約加入 IATA 永續採購計畫，為台灣首家參與航空公司。這是供應鏈永續合作，不是新加入 IATA 會員或取得飛安認證。"
       }
     ],
     "saf": [

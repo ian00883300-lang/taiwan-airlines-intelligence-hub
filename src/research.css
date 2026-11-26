@@ -1726,3 +1726,17 @@ abbr[title]:focus::after {
 .weekly-tracking-card dl { margin: 18px 0; }
 .weekly-tracking-card dt { font-weight: 600; color: #244d6a; margin-top: 14px; }
 .weekly-tracking-card dd { margin: 6px 0 0; line-height: 1.8; }
+
+/* Keep company facts readable as source-backed content grows. */
+.company-fact-search{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0;font-weight:600}
+.company-fact-search input{flex:1;min-width:200px;max-width:520px;padding:10px 12px;border:1px solid #bdcdd9;border-radius:8px;background:#fff;color:#18364b;font:inherit}
+.company-fact-search input:focus-visible{outline:3px solid #6ab6d2;outline-offset:2px}
+.company-identity .identity-topic-table caption{text-align:left;padding:10px 12px;font-weight:700;background:#edf3f8;color:#204762}
+.company-identity .identity-topic-table tbody tr:hover{background:#f6f9fc}
+@media(min-width:761px){
+.company-identity .identity-topic-table:not(.membership-listing) thead th:first-child{width:26%}
+.company-identity .identity-topic-table:not(.membership-listing) thead th:nth-child(2){width:74%}
+.company-identity .identity-topic-table td{font-size:15px;line-height:1.65}
+.company-identity .identity-topic-table tbody th{font-size:14px;line-height:1.55}
+}
+@media(max-width:600px){.company-fact-search{gap:6px}.company-fact-search input{width:100%;max-width:none;min-width:0;font-size:16px}}

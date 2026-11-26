@@ -1,37 +1,37 @@
 {
-  "title": "會員合作、企業差旅與主題航班",
-  "period_start": "2026-11-02",
-  "period_end": "2026-11-08",
-  "edited_date": "2026-11-05",
-  "note": "截至11月5日的本週整理，包含上週公告的持續追蹤；每則保留原公告日。活動預告與已發生事件分開說明。",
+  "title": "永續治理、客改貨進度與大洋洲新航線",
+  "period_start": "2026-11-23",
+  "period_end": "2026-11-29",
+  "edited_date": "2026-11-26",
+  "note": "截至 11 月 26 日；本週事件與前期持續追蹤分列，預定首航及投運不當成已完成。",
   "items": [
     {
-      "news_id": "jx-ey-miles-20261029",
-      "headline": "阿提哈德：2026年10月29日起雙向哩程合作",
-      "tracking": "COSMILE與Etihad Guest開放雙向哩程累積、補登及酬賓機票兌換，適用符合資格的雙方實際營運航班。公告列可兌換頭等、商務及經濟艙；艙位供應與累積資格依各計畫規則。合作可透過阿布達比延伸旅程，夥伴航網不計入星宇自營航點，也不等同航空聯盟會籍。",
-      "focus": "分析：擴大哩程用途可增加會員留存與轉機選擇；成效仍需觀察兌換可用性、銜接及旅客需求。",
-      "interview": "How does reciprocal mileage cooperation differ from codesharing and alliance membership?"
+      "news_id": "china-airlines-review-20261126-0",
+      "headline": "2026 永續評比：六項獎分開閱讀",
+      "tracking": "11 月 25 日獲 TCSA 百大永續典範、報告書白金級，以及氣候、社會共融、職業安全三項領袖獎；另獲 GCSA 報告書金級。兩項報告書獎來自不同評比，不應寫成同一獎項升降級。",
+      "focus": "比較已實現成果與未來承諾，並確認獎項、計畫及營運統計的不同範圍。",
+      "interview": "How do sustainability awards differ from operational certification?"
     },
     {
-      "news_id": "ci-newyear-20261104",
-      "headline": "跨年主題航班：12月31日CI837活動預告",
-      "tracking": "11月4日公告預定12月31日以A321neo執飛台北—曼谷CI837跨年主題航班，11月5日上午10時開賣。產品結合候機、機上餐飲、紀念品及目的地旅遊合作；這是指定日期的主題活動，不是新航線首航或全航線常態服務。",
-      "focus": "分析：將航班與目的地體驗結合，可增加產品差異化；不能僅憑推出活動就推定收益或載客率提升。",
-      "interview": "How can a themed flight differentiate an airline product?"
+      "news_id": "eva-air-review-20261126-2",
+      "headline": "IATA 永續採購計畫",
+      "tracking": "2026 年 11 月公告簽約加入 IATA 永續採購計畫，為台灣首家參與航空公司。這是供應鏈永續合作，不是新加入 IATA 會員或取得飛安認證。",
+      "focus": "比較已實現成果與未來承諾，並確認獎項、計畫及營運統計的不同範圍。",
+      "interview": "How do sustainability awards differ from operational certification?"
     },
     {
-      "news_id": "eva-hhtd-20261030",
-      "headline": "企業差旅：鴻海科技日展示787客艙服務",
-      "tracking": "10月30日首度以合作夥伴身分參與鴻海科技日，在南港展覽館設置活動專屬貴賓室並展示787皇璽桂冠艙座椅。官方將此次合作連結至企業差旅市場，強調航網、客艙、數位服務與會員權益；展場體驗空間不是新增機場貴賓室。",
-      "focus": "分析：企業差旅除了票價，也重視航班銜接、服務一致性與行程管理。展場合作提供接觸企業客戶的機會，但未揭露新增合約金額。",
-      "interview": "What do corporate travellers value beyond the ticket price?"
+      "news_id": "eva-air-review-20261126-4",
+      "headline": "777 客改貨：進廠與投運分階段",
+      "tracking": "11 月法說報導確認首架 777-300ER 已進廠改裝，預計 2027 年第二季投入營運；當時全貨機為 9 架，預計屆時增至 10 架。進廠不等於已交付貨機，投運時程仍屬預估。",
+      "focus": "比較已實現成果與未來承諾，並確認獎項、計畫及營運統計的不同範圍。",
+      "interview": "How does passenger-to-freighter conversion affect capacity planning?"
     },
     {
-      "news_id": "jx-rmq-ground-20261102",
-      "headline": "星宇：台中機場快線合作補足地面旅程",
-      "tracking": "交通局11月2日公告與星宇及Peanuts合作，推出3輛SNOOPY主題彩繪公車，分為春天、夏天與秋冬款，用於333路機場快線推廣。合作結合交通安全宣導與機場—市區交通，補充星宇中部航網的地面旅程體驗；不能由此推定公車由星宇營運或機票含免費接駁。",
-      "focus": "分析：航點競爭力也受機場可達性影響，旅客評估的是從住處到目的地的整段時間與便利性。",
-      "interview": "Why does ground access matter when an airline develops a secondary airport hub?"
+      "news_id": "starlux-review-20261126-6",
+      "headline": "大洋洲：已開賣、尚未首航",
+      "tracking": "台北—雪梨—奧克蘭於 2026 年 11 月 17 日開賣，預定 2027 年 3 月 23 日啟航。奧克蘭經雪梨延伸，不能寫成台北—奧克蘭不停站；目前仍列未來航線，不併入已營運航點。",
+      "focus": "比較已實現成果與未來承諾，並確認獎項、計畫及營運統計的不同範圍。",
+      "interview": "How do you distinguish an on-sale route from an operating route?"
     }
   ]
 }

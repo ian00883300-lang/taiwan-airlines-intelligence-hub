@@ -370,5 +370,41 @@
     "title": "連續 11 年 APEX 全球五星、首獲大中華區座椅舒適度獎",
     "issuer": "APEX（航空乘客體驗協會）",
     "detail": "公司公告連續第 11 年獲全球五星航空，並首次獲大中華區最佳座椅舒適度獎。屬旅客體驗肯定，不是飛安排名；公告未明列評等適用年度及頒獎日，故以公告日期記錄，保留過往年度紀錄。"
+  },
+  {
+    "source": "華航供稿｜中央社財經訊息平台",
+    "source_url": "https://www.cna.com.tw/business/chinese/451121",
+    "published_date": "2026-11-25",
+    "as_of": "2026-11-25",
+    "verified_date": "2026-11-26",
+    "status": "confirmed",
+    "corroboration_url": "https://www.cna.com.tw/news/ahel/202611250225.aspx",
+    "id": "china-airlines-sustainability-20261125",
+    "airline": "china-airlines",
+    "year": 2026,
+    "date": "2026-11-25",
+    "date_basis": "頒獎日",
+    "kind": "永續評比",
+    "issuer": "台灣永續能源研究基金會",
+    "title": "2026 GCSA／TCSA 六項永續獎",
+    "detail": "首次獲職業安全領袖獎；TCSA 報告書白金級與 GCSA 報告書金級分列，屬不同評比。"
+  },
+  {
+    "source": "長榮航空｜2026 永續獎與 IATA 永續採購",
+    "source_url": "https://www.evaair.com/zh-tw/about-eva-air/news/news-releases/2026-11-25-esg-iata.html",
+    "published_date": "2026-11-25",
+    "as_of": "2026-11-25",
+    "verified_date": "2026-11-26",
+    "status": "confirmed",
+    "corroboration_url": "https://www.cna.com.tw/news/ahel/202611250225.aspx",
+    "id": "eva-air-sustainability-20261125",
+    "airline": "eva-air",
+    "year": 2026,
+    "date": "2026-11-25",
+    "date_basis": "頒獎日",
+    "kind": "永續評比",
+    "issuer": "台灣永續能源研究基金會",
+    "title": "2026 GCSA／TCSA 七項永續獎",
+    "detail": "首次獲 GCSA 報告書金獎；另獲 TCSA 百大永續典範、報告書白金及供應鏈、社會共融、氣候、創新成長四項領袖獎。"
   }
 ]

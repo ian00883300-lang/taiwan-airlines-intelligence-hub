@@ -58,6 +58,8 @@ export function CompanyTimeline({ airline, Source }) {
 }
 
 export function CompanyIdentity({ a, Source }) {
+  const [query, setQuery] = useState('');
+  useEffect(() => setQuery(''), [a.id]);
   const records =
     a.id === "starlux"
       ? identity.facts
@@ -81,9 +83,11 @@ export function CompanyIdentity({ a, Source }) {
         <Source item={securities[a.id]} compact />
       </div>
       <div className="table-wrap research-table identity-topic-table membership-listing"><table><caption>組織參與與資本市場里程碑</caption><thead><tr><th>項目</th><th>日期</th><th>重點</th></tr></thead><tbody>{membershipListing[a.id].map(record=><tr key={record.label}><th scope="row">{record.label}</th><td data-label="日期">{record.date}</td><td data-label="重點">{record.body}<Source item={record} compact /></td></tr>)}</tbody></table><p className="fineprint">IATA 為航空運輸產業協會；ICAO 為政府間組織；IOSA 為營運安全稽核。興櫃、上櫃與上市分別記錄。</p></div>
+      <label className="company-fact-search">搜尋公司與品牌資料<input type="search" value={query} onChange={event=>setQuery(event.target.value)} placeholder="輸入公司治理、品牌、組織關鍵字" /></label>
+      {query && !records.some(record=>JSON.stringify([record.label,record.title,record.body,record.value]).toLowerCase().includes(query.trim().toLowerCase())) && <p role="status">沒有符合的資料，請換個關鍵字。</p>}
       {['公司基本資料','公司治理','組織架構','品牌理念','品牌與設計','機隊歷史快照'].map(category=>{
  const categoryOf=record=>a.id==='starlux'?(/機隊/.test(record.label)?'機隊歷史快照':/設計|識別|AIRSORAYAMA/.test(record.label)?'品牌與設計':/董事/.test(record.label)?'公司治理':'公司基本資料'):a.sections.brand.includes(record)?'品牌理念':a.sections.governance.includes(record)?'公司治理':a.sections.organization.includes(record)?'組織架構':'公司基本資料';
- const rows=records.filter(r=>categoryOf(r)===category);if(!rows.length)return null;
+ const rows=records.filter(r=>categoryOf(r)===category && JSON.stringify([r.label,r.title,r.body,r.value]).toLowerCase().includes(query.trim().toLowerCase()));if(!rows.length)return null;
  return <div className="table-wrap research-table identity-topic-table" key={category}><table><caption>{category}</caption><thead><tr><th>項目</th><th>公開資料</th></tr></thead><tbody>{rows.map((record,index)=><tr key={index}><th scope="row">{record.label||record.title}</th><td data-label="公開資料">{record.value!=null?(typeof record.value==='number'?number(record.value)+' '+(record.unit||''):record.value):record.body||'尚待官方資料查核'}<Source item={record}/></td></tr>)}</tbody></table></div>;
  })}
       {dossier.airlines[a.id].group_entities && (

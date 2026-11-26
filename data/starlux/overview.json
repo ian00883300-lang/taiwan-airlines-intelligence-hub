@@ -335,7 +335,19 @@
         "source_id": "jxFhsSupport"
       }
     ],
-    "routes": [],
+    "routes": [
+      {
+        "source": "星宇航空｜大洋洲航線開賣公告",
+        "source_url": "https://www.starlux-airlines.com/zh-TW/about-us/media-center/news/2026/20261117",
+        "published_date": "2026-11-17",
+        "as_of": "2026-11-17",
+        "verified_date": "2026-11-26",
+        "status": "confirmed",
+        "corroboration_url": "https://latestnews.starlux-airlines.com/zh-Global/about-us/travel-advisories/advisories/latest-news/oceania-sale",
+        "title": "大洋洲：已開賣、尚未首航",
+        "body": "台北—雪梨—奧克蘭於 2026 年 11 月 17 日開賣，預定 2027 年 3 月 23 日啟航。奧克蘭經雪梨延伸，不能寫成台北—奧克蘭不停站；目前仍列未來航線，不併入已營運航點。"
+      }
+    ],
     "hubs": [
       {
         "title": "北中南布局：營運與公告分開",
@@ -1014,6 +1026,17 @@
         "verified_date": "2026-10-20",
         "status": "announced",
         "source_id": "jxFleetOutlook20261020"
+      },
+      {
+        "source": "星宇航空｜大洋洲航線開賣公告",
+        "source_url": "https://www.starlux-airlines.com/zh-TW/about-us/media-center/news/2026/20261117",
+        "published_date": "2026-11-17",
+        "as_of": "2026-11-17",
+        "verified_date": "2026-11-26",
+        "status": "confirmed",
+        "corroboration_url": "https://latestnews.starlux-airlines.com/zh-Global/about-us/travel-advisories/advisories/latest-news/oceania-sale",
+        "title": "大洋洲拓展：行銷與營運時點分開",
+        "body": "新航線結合 CHILL 研究所互動企劃，活動期間為 2026 年 11 月 17 日至 2027 年 3 月 16 日。分析：目的地內容可協助旅客規劃行程，但活動上線不代表航線已營運，也不能推定訂位轉換率。"
       }
     ],
     "advantages": [
