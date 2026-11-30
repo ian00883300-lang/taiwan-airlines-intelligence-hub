@@ -2560,5 +2560,38 @@
     "status": "confirmed",
     "id": "eva-marathon-20261025",
     "level": 1
+  },
+  {
+    "id": "department-general",
+    "title": "長榮航空｜經營團隊及各部門業務",
+    "source": "長榮航空｜經營團隊及各部門業務",
+    "source_url": "https://www.evaair.com/zh-tw/about-eva-air/about-us/management-team/",
+    "level": "primary",
+    "published_date": null,
+    "as_of": null,
+    "verified_date": "2026-11-26",
+    "status": "confirmed"
+  },
+  {
+    "id": "department-china-airlines",
+    "title": "華航｜2024 年報部門職掌（歷史資料）",
+    "source": "華航｜2024 年報部門職掌（歷史資料）",
+    "source_url": "https://www.china-airlines.com/cn/zh/Images/annual_2024_ZH_tcm443-71562.pdf",
+    "level": "primary",
+    "published_date": null,
+    "as_of": "2024-12-31",
+    "verified_date": "2026-11-26",
+    "status": "confirmed"
+  },
+  {
+    "id": "department-starlux",
+    "title": "星宇航空｜官方組織架構圖",
+    "source": "星宇航空｜官方組織架構圖",
+    "source_url": "https://webassets2.starlux-airlines.com/zh-TW/Images/organizational_chart_260415_CH_tcm5-15434.pdf",
+    "level": "primary",
+    "published_date": null,
+    "as_of": null,
+    "verified_date": "2026-11-26",
+    "status": "confirmed"
   }
 ]

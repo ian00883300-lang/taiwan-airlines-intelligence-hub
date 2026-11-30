@@ -24,6 +24,7 @@
     "safety-unstable-approach",
     "training-uncertain-answer",
     "cargo-loading",
-    "ci-traffic-distance"
+    "ci-traffic-distance",
+    "ci-route-departments"
   ]
 }

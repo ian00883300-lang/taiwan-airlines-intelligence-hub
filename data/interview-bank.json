@@ -3895,5 +3895,335 @@
         "jxAnnual"
       ]
     }
+  },
+  {
+    "source": "長榮航空｜經營團隊及各部門業務",
+    "source_url": "https://www.evaair.com/zh-tw/about-eva-air/about-us/management-team/",
+    "as_of": null,
+    "published_date": null,
+    "verified_date": "2026-11-26",
+    "status": "confirmed",
+    "id": "departments-important",
+    "airline": "General",
+    "topic": "Teamwork",
+    "question": "哪個部門最重要？",
+    "question_en": "Which airline department is most important?",
+    "answer": "No single department can deliver a safe flight alone. Safety and compliance are shared constraints, while each team has defined expertise and authority. The lead depends on the issue, and clear handovers matter more than ranking departments.",
+    "answer_30": "No single department can deliver a safe flight alone. Safety and compliance are shared constraints, while each team has defined expertise and authority. The lead depends on the issue, and clear handovers matter more than ranking departments.",
+    "answer_60": "No single department can deliver a safe flight alone. Safety and compliance are shared constraints, while each team has defined expertise and authority. The lead depends on the issue, and clear handovers matter more than ranking departments. For a technical concern, qualified maintenance personnel provide the assessment. Pilots confirm relevant limitations without signing off another team’s work.",
+    "chinese_answer": "我不會把航空公司簡化成單一部門最重要。安全與法規是共同底線，飛航能否完成則依賴航務、修護、簽派、地勤與客艙各自完成專業責任。遇到特定問題，應由具備權責與資訊的單位主導處理；重點是清楚交接與相互查證，而不是用職位高低取代專業判斷。",
+    "answer_zh_30": "我不會把航空公司簡化成單一部門最重要。安全與法規是共同底線，飛航能否完成則依賴航務、修護、簽派、地勤與客艙各自完成專業責任。遇到特定問題，應由具備權責與資訊的單位主導處理；重點是清楚交接與相互查證，而不是用職位高低取代專業判斷。",
+    "answer_zh_60": "我不會把航空公司簡化成單一部門最重要。安全與法規是共同底線，飛航能否完成則依賴航務、修護、簽派、地勤與客艙各自完成專業責任。遇到特定問題，應由具備權責與資訊的單位主導處理；重點是清楚交接與相互查證，而不是用職位高低取代專業判斷。\n\n例如機況疑慮需要合格修護人員評估；旅客安置則由相關服務單位協調。機師應確認自己需要的資訊與限制，不越權替別人簽認。",
+    "key_points": [
+      "權責界線",
+      "資訊共享",
+      "程序與升級"
+    ],
+    "keywords": [
+      "部門",
+      "協作",
+      "組織"
+    ],
+    "answer_outline": [
+      "先確認問題與負責單位",
+      "共享已確認資訊與限制",
+      "按程序協調及追蹤"
+    ],
+    "follow_up": "如果兩個部門都說不是自己的責任，你會怎麼處理？",
+    "difficulty": "進階",
+    "why_it_matters": "將組織知識轉化為有權責界線的合作能力。",
+    "content_type": "original_practice",
+    "answer_basis": "source_based_analysis",
+    "note": "原創練習題；協作情境為分析，不是歷屆題或公司的內部標準程序。",
+    "source_id": "department-general",
+    "deep_dive": {
+      "analysis_zh": "我不會把航空公司簡化成單一部門最重要。安全與法規是共同底線，飛航能否完成則依賴航務、修護、簽派、地勤與客艙各自完成專業責任。遇到特定問題，應由具備權責與資訊的單位主導處理；重點是清楚交接與相互查證，而不是用職位高低取代專業判斷。\n\n例如機況疑慮需要合格修護人員評估；旅客安置則由相關服務單位協調。機師應確認自己需要的資訊與限制，不越權替別人簽認。",
+      "analysis_en": "No single department can deliver a safe flight alone. Safety and compliance are shared constraints, while each team has defined expertise and authority. The lead depends on the issue, and clear handovers matter more than ranking departments. For a technical concern, qualified maintenance personnel provide the assessment. Pilots confirm relevant limitations without signing off another team’s work.",
+      "pitfalls": [
+        "把部門層級誤當成專業決策權",
+        "將情境分析說成公司內部標準程序"
+      ],
+      "follow_ups": [
+        "如果兩個部門都說不是自己的責任，你會怎麼處理？"
+      ],
+      "evidence_ids": [
+        "department-general"
+      ]
+    }
+  },
+  {
+    "source": "長榮航空｜經營團隊及各部門業務",
+    "source_url": "https://www.evaair.com/zh-tw/about-eva-air/about-us/management-team/",
+    "as_of": null,
+    "published_date": null,
+    "verified_date": "2026-11-26",
+    "status": "confirmed",
+    "id": "department-delay",
+    "airline": "General",
+    "topic": "CRM",
+    "question": "延誤時，機師如何與其他部門協調？",
+    "question_en": "How should a pilot coordinate during a delay?",
+    "answer": "I would establish the cause, unresolved constraints and a shared operational picture through the designated channels. I would confirm relevant aircraft, crew and passenger information and agree on the next update, rather than promise an unconfirmed departure time.",
+    "answer_30": "I would establish the cause, unresolved constraints and a shared operational picture through the designated channels. I would confirm relevant aircraft, crew and passenger information and agree on the next update, rather than promise an unconfirmed departure time.",
+    "answer_60": "I would establish the cause, unresolved constraints and a shared operational picture through the designated channels. I would confirm relevant aircraft, crew and passenger information and agree on the next update, rather than promise an unconfirmed departure time. If reports conflict, I would identify the discrepancy and ask the responsible team to confirm the latest version. Unresolved issues should be escalated through the prescribed process.",
+    "chinese_answer": "我會先確認延誤原因、尚未解除的限制與各單位目前掌握的資訊，再透過公司指定窗口建立共同狀態。與相關單位確認機況、機組可用性、旅客及載重資料，約定下次更新時間；對外只傳達已確認的資訊，不為追求準點而跳過必要檢查或承諾未確認的起飛時間。",
+    "answer_zh_30": "我會先確認延誤原因、尚未解除的限制與各單位目前掌握的資訊，再透過公司指定窗口建立共同狀態。與相關單位確認機況、機組可用性、旅客及載重資料，約定下次更新時間；對外只傳達已確認的資訊，不為追求準點而跳過必要檢查或承諾未確認的起飛時間。",
+    "answer_zh_60": "我會先確認延誤原因、尚未解除的限制與各單位目前掌握的資訊，再透過公司指定窗口建立共同狀態。與相關單位確認機況、機組可用性、旅客及載重資料，約定下次更新時間；對外只傳達已確認的資訊，不為追求準點而跳過必要檢查或承諾未確認的起飛時間。\n\n若資訊矛盾，指出差異並請負責單位確認版本；持續超出職權或資源時，按程序升級處理，並記錄決策依據。",
+    "key_points": [
+      "權責界線",
+      "資訊共享",
+      "程序與升級"
+    ],
+    "keywords": [
+      "部門",
+      "協作",
+      "組織"
+    ],
+    "answer_outline": [
+      "先確認問題與負責單位",
+      "共享已確認資訊與限制",
+      "按程序協調及追蹤"
+    ],
+    "follow_up": "地勤說已完成但系統資料尚未更新時，你怎麼做？",
+    "difficulty": "進階",
+    "why_it_matters": "將組織知識轉化為有權責界線的合作能力。",
+    "content_type": "original_practice",
+    "answer_basis": "source_based_analysis",
+    "note": "原創練習題；協作情境為分析，不是歷屆題或公司的內部標準程序。",
+    "source_id": "department-general",
+    "deep_dive": {
+      "analysis_zh": "我會先確認延誤原因、尚未解除的限制與各單位目前掌握的資訊，再透過公司指定窗口建立共同狀態。與相關單位確認機況、機組可用性、旅客及載重資料，約定下次更新時間；對外只傳達已確認的資訊，不為追求準點而跳過必要檢查或承諾未確認的起飛時間。\n\n若資訊矛盾，指出差異並請負責單位確認版本；持續超出職權或資源時，按程序升級處理，並記錄決策依據。",
+      "analysis_en": "I would establish the cause, unresolved constraints and a shared operational picture through the designated channels. I would confirm relevant aircraft, crew and passenger information and agree on the next update, rather than promise an unconfirmed departure time. If reports conflict, I would identify the discrepancy and ask the responsible team to confirm the latest version. Unresolved issues should be escalated through the prescribed process.",
+      "pitfalls": [
+        "把部門層級誤當成專業決策權",
+        "將情境分析說成公司內部標準程序"
+      ],
+      "follow_ups": [
+        "地勤說已完成但系統資料尚未更新時，你怎麼做？"
+      ],
+      "evidence_ids": [
+        "department-general"
+      ]
+    }
+  },
+  {
+    "source": "長榮航空｜經營團隊及各部門業務",
+    "source_url": "https://www.evaair.com/zh-tw/about-eva-air/about-us/management-team/",
+    "as_of": null,
+    "published_date": null,
+    "verified_date": "2026-11-26",
+    "status": "confirmed",
+    "id": "department-conflict",
+    "airline": "General",
+    "topic": "Conflict",
+    "question": "商業單位要求盡快起飛，但仍有安全疑慮？",
+    "question_en": "What if commercial pressure conflicts with a safety concern?",
+    "answer": "I would explain the unresolved concern and the evidence needed. Safety and regulatory limits are not traded for revenue or punctuality, but I would help the team identify compliant alternatives and communicate the next step.",
+    "answer_30": "I would explain the unresolved concern and the evidence needed. Safety and regulatory limits are not traded for revenue or punctuality, but I would help the team identify compliant alternatives and communicate the next step.",
+    "answer_60": "I would explain the unresolved concern and the evidence needed. Safety and regulatory limits are not traded for revenue or punctuality, but I would help the team identify compliant alternatives and communicate the next step. If pressure continues, I would escalate through the appropriate channel and retain the necessary records, without making assumptions about other teams’ motives.",
+    "chinese_answer": "我會清楚說明目前未解除的疑慮、所需證據及可能影響，請相應專業單位查證。安全與法規限制不是可以用營收或準點率交換的條件；但我仍會積極協助尋找合規替代方案，例如調整資源或旅客安排，而不是只說不行卻不溝通下一步。",
+    "answer_zh_30": "我會清楚說明目前未解除的疑慮、所需證據及可能影響，請相應專業單位查證。安全與法規限制不是可以用營收或準點率交換的條件；但我仍會積極協助尋找合規替代方案，例如調整資源或旅客安排，而不是只說不行卻不溝通下一步。",
+    "answer_zh_60": "我會清楚說明目前未解除的疑慮、所需證據及可能影響，請相應專業單位查證。安全與法規限制不是可以用營收或準點率交換的條件；但我仍會積極協助尋找合規替代方案，例如調整資源或旅客安排，而不是只說不行卻不溝通下一步。\n\n若壓力持續，依公司程序向適當層級提出，保留必要紀錄。回答應聚焦事實與權責，不把商業部門描寫成忽視安全。",
+    "key_points": [
+      "權責界線",
+      "資訊共享",
+      "程序與升級"
+    ],
+    "keywords": [
+      "部門",
+      "協作",
+      "組織"
+    ],
+    "answer_outline": [
+      "先確認問題與負責單位",
+      "共享已確認資訊與限制",
+      "按程序協調及追蹤"
+    ],
+    "follow_up": "如何讓拒絕變成建設性的協作？",
+    "difficulty": "進階",
+    "why_it_matters": "將組織知識轉化為有權責界線的合作能力。",
+    "content_type": "original_practice",
+    "answer_basis": "source_based_analysis",
+    "note": "原創練習題；協作情境為分析，不是歷屆題或公司的內部標準程序。",
+    "source_id": "department-general",
+    "deep_dive": {
+      "analysis_zh": "我會清楚說明目前未解除的疑慮、所需證據及可能影響，請相應專業單位查證。安全與法規限制不是可以用營收或準點率交換的條件；但我仍會積極協助尋找合規替代方案，例如調整資源或旅客安排，而不是只說不行卻不溝通下一步。\n\n若壓力持續，依公司程序向適當層級提出，保留必要紀錄。回答應聚焦事實與權責，不把商業部門描寫成忽視安全。",
+      "analysis_en": "I would explain the unresolved concern and the evidence needed. Safety and regulatory limits are not traded for revenue or punctuality, but I would help the team identify compliant alternatives and communicate the next step. If pressure continues, I would escalate through the appropriate channel and retain the necessary records, without making assumptions about other teams’ motives.",
+      "pitfalls": [
+        "把部門層級誤當成專業決策權",
+        "將情境分析說成公司內部標準程序"
+      ],
+      "follow_ups": [
+        "如何讓拒絕變成建設性的協作？"
+      ],
+      "evidence_ids": [
+        "department-general"
+      ]
+    }
+  },
+  {
+    "source": "華航｜2024 年報部門職掌（歷史資料）",
+    "source_url": "https://www.china-airlines.com/cn/zh/Images/annual_2024_ZH_tcm443-71562.pdf",
+    "as_of": "2024-12-31",
+    "published_date": null,
+    "verified_date": "2026-11-26",
+    "status": "confirmed",
+    "id": "ci-route-departments",
+    "airline": "china-airlines",
+    "topic": "Company Knowledge",
+    "question": "華航開新航線，企業發展與安全單位如何配合？",
+    "question_en": "How do planning and safety teams contribute to a new CAL route?",
+    "answer": "CAL’s 2024 annual report assigns traffic rights, fleet planning and codeshare cooperation to corporate development, while the safety office supports safety systems and analysis. A route launch requires commercial and operational readiness together.",
+    "answer_30": "CAL’s 2024 annual report assigns traffic rights, fleet planning and codeshare cooperation to corporate development, while the safety office supports safety systems and analysis. A route launch requires commercial and operational readiness together.",
+    "answer_60": "CAL’s 2024 annual report assigns traffic rights, fleet planning and codeshare cooperation to corporate development, while the safety office supports safety systems and analysis. A route launch requires commercial and operational readiness together. The annual report is a dated reference. As a pilot applicant, I would focus on training, airport information and approved procedures rather than inventing an internal approval chain.",
+    "chinese_answer": "華航2024年報將航權、機隊計畫與共用班號等列入企業發展室職掌，企業安全室則負責安全制度與相關分析。我的理解是，新航線除了市場吸引力，還要把機隊、人員、機場條件及風險評估整合起來；這是跨部門工作，不能由售票開賣直接推定營運準備全部完成。",
+    "answer_zh_30": "華航2024年報將航權、機隊計畫與共用班號等列入企業發展室職掌，企業安全室則負責安全制度與相關分析。我的理解是，新航線除了市場吸引力，還要把機隊、人員、機場條件及風險評估整合起來；這是跨部門工作，不能由售票開賣直接推定營運準備全部完成。",
+    "answer_zh_60": "華航2024年報將航權、機隊計畫與共用班號等列入企業發展室職掌，企業安全室則負責安全制度與相關分析。我的理解是，新航線除了市場吸引力，還要把機隊、人員、機場條件及風險評估整合起來；這是跨部門工作，不能由售票開賣直接推定營運準備全部完成。\n\n該年報是歷史職掌資料，面試前仍應核對最新組織。從機師角度，我會重視訓練、機場資訊與正式程序，而非自行推測公司內部核准流程。",
+    "key_points": [
+      "權責界線",
+      "資訊共享",
+      "程序與升級"
+    ],
+    "keywords": [
+      "部門",
+      "協作",
+      "組織"
+    ],
+    "answer_outline": [
+      "先確認問題與負責單位",
+      "共享已確認資訊與限制",
+      "按程序協調及追蹤"
+    ],
+    "follow_up": "新航線售票後，若飛機交付延遲怎麼辦？",
+    "difficulty": "進階",
+    "why_it_matters": "將組織知識轉化為有權責界線的合作能力。",
+    "content_type": "original_practice",
+    "answer_basis": "source_based_analysis",
+    "note": "原創練習題；協作情境為分析，不是歷屆題或公司的內部標準程序。",
+    "source_id": "department-china-airlines",
+    "deep_dive": {
+      "analysis_zh": "華航2024年報將航權、機隊計畫與共用班號等列入企業發展室職掌，企業安全室則負責安全制度與相關分析。我的理解是，新航線除了市場吸引力，還要把機隊、人員、機場條件及風險評估整合起來；這是跨部門工作，不能由售票開賣直接推定營運準備全部完成。\n\n該年報是歷史職掌資料，面試前仍應核對最新組織。從機師角度，我會重視訓練、機場資訊與正式程序，而非自行推測公司內部核准流程。",
+      "analysis_en": "CAL’s 2024 annual report assigns traffic rights, fleet planning and codeshare cooperation to corporate development, while the safety office supports safety systems and analysis. A route launch requires commercial and operational readiness together. The annual report is a dated reference. As a pilot applicant, I would focus on training, airport information and approved procedures rather than inventing an internal approval chain.",
+      "pitfalls": [
+        "把部門層級誤當成專業決策權",
+        "將情境分析說成公司內部標準程序"
+      ],
+      "follow_ups": [
+        "新航線售票後，若飛機交付延遲怎麼辦？"
+      ],
+      "evidence_ids": [
+        "department-china-airlines"
+      ]
+    }
+  },
+  {
+    "source": "長榮航空｜經營團隊及各部門業務",
+    "source_url": "https://www.evaair.com/zh-tw/about-eva-air/about-us/management-team/",
+    "as_of": null,
+    "published_date": null,
+    "verified_date": "2026-11-26",
+    "status": "confirmed",
+    "id": "eva-conversion-teams",
+    "airline": "eva-air",
+    "topic": "Fleet",
+    "question": "長榮客改貨計畫需要哪些部門合作？",
+    "question_en": "Which teams are involved in a passenger-to-freighter conversion?",
+    "answer": "Conversion is not simply removing seats. Planning and finance assess investment and downtime, engineering and approved organisations address modification requirements, and cargo, operations and training teams prepare for service. Entering conversion is not the same as entering service.",
+    "answer_30": "Conversion is not simply removing seats. Planning and finance assess investment and downtime, engineering and approved organisations address modification requirements, and cargo, operations and training teams prepare for service. Entering conversion is not the same as entering service.",
+    "answer_60": "Conversion is not simply removing seats. Planning and finance assess investment and downtime, engineering and approved organisations address modification requirements, and cargo, operations and training teams prepare for service. Entering conversion is not the same as entering service. Actual responsibilities depend on approved arrangements. Economics also depend on remaining life, maintenance costs and demand, not just acquisition cost.",
+    "chinese_answer": "客改貨不只是拆座椅。規劃與財務需評估投資及停場影響，工程與合格改裝單位處理改裝及適航要求，貨運單位評估貨源與裝載需求，航務與訓練單位確認相關資格和程序。進廠、完成改裝與投入營運是不同里程碑，不宜提前把計畫中的貨機列為已可使用運能。",
+    "answer_zh_30": "客改貨不只是拆座椅。規劃與財務需評估投資及停場影響，工程與合格改裝單位處理改裝及適航要求，貨運單位評估貨源與裝載需求，航務與訓練單位確認相關資格和程序。進廠、完成改裝與投入營運是不同里程碑，不宜提前把計畫中的貨機列為已可使用運能。",
+    "answer_zh_60": "客改貨不只是拆座椅。規劃與財務需評估投資及停場影響，工程與合格改裝單位處理改裝及適航要求，貨運單位評估貨源與裝載需求，航務與訓練單位確認相關資格和程序。進廠、完成改裝與投入營運是不同里程碑，不宜提前把計畫中的貨機列為已可使用運能。\n\n實際責任由公司與主管機關核定的安排決定。評估效益也要看改裝成本、剩餘壽命、維修與需求，不只比較購機價格。",
+    "key_points": [
+      "權責界線",
+      "資訊共享",
+      "程序與升級"
+    ],
+    "keywords": [
+      "部門",
+      "協作",
+      "組織"
+    ],
+    "answer_outline": [
+      "先確認問題與負責單位",
+      "共享已確認資訊與限制",
+      "按程序協調及追蹤"
+    ],
+    "follow_up": "改裝延後會影響哪些營運安排？",
+    "difficulty": "進階",
+    "why_it_matters": "將組織知識轉化為有權責界線的合作能力。",
+    "content_type": "original_practice",
+    "answer_basis": "source_based_analysis",
+    "note": "原創練習題；協作情境為分析，不是歷屆題或公司的內部標準程序。",
+    "source_id": "department-general",
+    "deep_dive": {
+      "analysis_zh": "客改貨不只是拆座椅。規劃與財務需評估投資及停場影響，工程與合格改裝單位處理改裝及適航要求，貨運單位評估貨源與裝載需求，航務與訓練單位確認相關資格和程序。進廠、完成改裝與投入營運是不同里程碑，不宜提前把計畫中的貨機列為已可使用運能。\n\n實際責任由公司與主管機關核定的安排決定。評估效益也要看改裝成本、剩餘壽命、維修與需求，不只比較購機價格。",
+      "analysis_en": "Conversion is not simply removing seats. Planning and finance assess investment and downtime, engineering and approved organisations address modification requirements, and cargo, operations and training teams prepare for service. Entering conversion is not the same as entering service. Actual responsibilities depend on approved arrangements. Economics also depend on remaining life, maintenance costs and demand, not just acquisition cost.",
+      "pitfalls": [
+        "把部門層級誤當成專業決策權",
+        "將情境分析說成公司內部標準程序"
+      ],
+      "follow_ups": [
+        "改裝延後會影響哪些營運安排？"
+      ],
+      "evidence_ids": [
+        "department-general"
+      ]
+    }
+  },
+  {
+    "source": "星宇航空｜官方組織架構圖",
+    "source_url": "https://webassets2.starlux-airlines.com/zh-TW/Images/organizational_chart_260415_CH_tcm5-15434.pdf",
+    "as_of": null,
+    "published_date": null,
+    "verified_date": "2026-11-26",
+    "status": "confirmed",
+    "id": "jx-expansion-teams",
+    "airline": "starlux",
+    "topic": "Company Knowledge",
+    "question": "星宇拓展新航點時，哪些協作最重要？",
+    "question_en": "What coordination matters when STARLUX expands its network?",
+    "answer": "STARLUX’s organisation chart lists distinct control, flight, maintenance, airport, ground and cabin units. I would focus on consistent readiness information across those teams. An organisation chart alone does not establish detailed approval authority.",
+    "answer_30": "STARLUX’s organisation chart lists distinct control, flight, maintenance, airport, ground and cabin units. I would focus on consistent readiness information across those teams. An organisation chart alone does not establish detailed approval authority.",
+    "answer_60": "STARLUX’s organisation chart lists distinct control, flight, maintenance, airport, ground and cabin units. I would focus on consistent readiness information across those teams. An organisation chart alone does not establish detailed approval authority. For a planned route, I would distinguish ticket sales from actual launch and consider station readiness and connecting passengers without claiming knowledge of internal procedures.",
+    "chinese_answer": "星宇官方組織圖列有聯合管制中心、航務、機務、機場運務、地勤及空服等不同單位。我會用航班準備情境理解彼此接口：確認飛機與人員、機場服務與旅客資訊是否一致。組織圖能證明單位存在，卻不能單憑名稱推定誰有最終核准權，仍須依公司正式制度。",
+    "answer_zh_30": "星宇官方組織圖列有聯合管制中心、航務、機務、機場運務、地勤及空服等不同單位。我會用航班準備情境理解彼此接口：確認飛機與人員、機場服務與旅客資訊是否一致。組織圖能證明單位存在，卻不能單憑名稱推定誰有最終核准權，仍須依公司正式制度。",
+    "answer_zh_60": "星宇官方組織圖列有聯合管制中心、航務、機務、機場運務、地勤及空服等不同單位。我會用航班準備情境理解彼此接口：確認飛機與人員、機場服務與旅客資訊是否一致。組織圖能證明單位存在，卻不能單憑名稱推定誰有最終核准權，仍須依公司正式制度。\n\n以預定紐澳航線為例，還需分清開賣與實際首航，並準備延伸航段、場站及旅客銜接；這些是分析重點，不是聲稱已掌握內部作業。",
+    "key_points": [
+      "權責界線",
+      "資訊共享",
+      "程序與升級"
+    ],
+    "keywords": [
+      "部門",
+      "協作",
+      "組織"
+    ],
+    "answer_outline": [
+      "先確認問題與負責單位",
+      "共享已確認資訊與限制",
+      "按程序協調及追蹤"
+    ],
+    "follow_up": "組織圖和實際職掌文件有何不同？",
+    "difficulty": "進階",
+    "why_it_matters": "將組織知識轉化為有權責界線的合作能力。",
+    "content_type": "original_practice",
+    "answer_basis": "source_based_analysis",
+    "note": "原創練習題；協作情境為分析，不是歷屆題或公司的內部標準程序。",
+    "source_id": "department-starlux",
+    "deep_dive": {
+      "analysis_zh": "星宇官方組織圖列有聯合管制中心、航務、機務、機場運務、地勤及空服等不同單位。我會用航班準備情境理解彼此接口：確認飛機與人員、機場服務與旅客資訊是否一致。組織圖能證明單位存在，卻不能單憑名稱推定誰有最終核准權，仍須依公司正式制度。\n\n以預定紐澳航線為例，還需分清開賣與實際首航，並準備延伸航段、場站及旅客銜接；這些是分析重點，不是聲稱已掌握內部作業。",
+      "analysis_en": "STARLUX’s organisation chart lists distinct control, flight, maintenance, airport, ground and cabin units. I would focus on consistent readiness information across those teams. An organisation chart alone does not establish detailed approval authority. For a planned route, I would distinguish ticket sales from actual launch and consider station readiness and connecting passengers without claiming knowledge of internal procedures.",
+      "pitfalls": [
+        "把部門層級誤當成專業決策權",
+        "將情境分析說成公司內部標準程序"
+      ],
+      "follow_ups": [
+        "組織圖和實際職掌文件有何不同？"
+      ],
+      "evidence_ids": [
+        "department-starlux"
+      ]
+    }
   }
 ]

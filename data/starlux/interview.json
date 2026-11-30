@@ -52,6 +52,7 @@
     "safety-unstable-approach",
     "training-uncertain-answer",
     "cargo-loading",
-    "jx-cargo-distance"
+    "jx-cargo-distance",
+    "jx-expansion-teams"
   ]
 }

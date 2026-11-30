@@ -1,3 +1,4 @@
+import departmentGuides from "../data/department-guide.json";
 import membershipListing from "../data/membership-listing.json";
 import {Chart, DoughnutController, ArcElement, Tooltip, Legend} from "chart.js";
 import securities from "../data/securities.json";
@@ -90,6 +91,7 @@ export function CompanyIdentity({ a, Source }) {
  const rows=records.filter(r=>categoryOf(r)===category && JSON.stringify([r.label,r.title,r.body,r.value]).toLowerCase().includes(query.trim().toLowerCase()));if(!rows.length)return null;
  return <div className="table-wrap research-table identity-topic-table" key={category}><table><caption>{category}</caption><thead><tr><th>項目</th><th>公開資料</th></tr></thead><tbody>{rows.map((record,index)=><tr key={index}><th scope="row">{record.label||record.title}</th><td data-label="公開資料">{record.value!=null?(typeof record.value==='number'?number(record.value)+' '+(record.unit||''):record.value):record.body||'尚待官方資料查核'}<Source item={record}/></td></tr>)}</tbody></table></div>;
  })}
+      <DepartmentGuide airline={a.id} Source={Source} />
       {dossier.airlines[a.id].group_entities && (
         <CompanyGroup airline={a.id} Source={Source} />
       )}
@@ -604,4 +606,14 @@ export function CashFlowResearch({ airline, Source }) {
       <Source item={record} />
     </section>
   );
+}
+
+function DepartmentGuide({airline,Source}) {
+ const guide=departmentGuides[airline];
+ if(!guide)return null;
+ return <section className="department-guide" aria-label="部門分工與協作">
+ <h3>部門分工與協作</h3><p className="fineprint">{guide.note}</p>
+ <div className="table-wrap research-table"><table><thead><tr><th>部門／單位</th><th>官方資料摘要</th><th>協作重點（分析）</th></tr></thead><tbody>{guide.rows.map(row=><tr key={row[0]}><th scope="row">{row[0]}</th><td data-label="官方資料摘要">{row[1]}</td><td data-label="協作重點（分析）">{row[2]}</td></tr>)}</tbody></table></div>
+ <Source item={guide}/><p className="department-interview-link"><a href={'#'+airline+'/interview'}>練習部門分工與跨部門合作面試題 →</a></p>
+ </section>;
 }
